@@ -1,12 +1,8 @@
 body {
     background-color: hsl(212, 45%, 89%);
     height: 100vh;
-    width: 100%;
+    width: auto;
 }
-
-/* p {
-    font-size: 15px;
-} */
 
 .attribution { 
     font-size: 11px; text-align: center; 
